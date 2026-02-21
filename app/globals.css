@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f0e6;
+  --paper-muted: #efe4d6;
+  --ink: #1b1815;
+  --ink-muted: #5b4e42;
+  --accent: #c66b2f;
+  --accent-soft: #f2c078;
+  --accent-cool: #1f6f78;
+  --ring: rgba(31, 111, 120, 0.35);
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+}
+
+body {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(1200px 500px at 5% -10%, #f8e4bf 0%, transparent 60%),
+    radial-gradient(900px 600px at 100% 0%, #d6e6e4 0%, transparent 55%),
+    linear-gradient(180deg, var(--paper), var(--paper-muted));
+  color: var(--ink);
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+}
